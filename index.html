@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="WebberZone on GitHub — free, open-source WordPress plugins for user retention and engagement by Ajay D'Souza since 2005.">
+  <meta name="description" content="WebberZone on GitHub — open-source WordPress plugins and premium tools for user retention, content discovery, search, and customer onboarding by Ajay D'Souza since 2005.">
   <meta property="og:title" content="WebberZone on GitHub">
-  <meta property="og:description" content="Open-source WordPress plugins for related posts, popular posts, search, knowledge base & more. Free and actively maintained.">
+  <meta property="og:description" content="Open-source WordPress plugins for related posts, popular posts, search, and knowledge bases, plus FreemKit for Freemius-to-Kit customer onboarding.">
   <meta property="og:image" content="assets/WebberZone_Logo_OnLight.svg">
   <title>WebberZone on GitHub</title>
   <link rel="icon" type="image/x-icon" href="favicon.ico">
@@ -678,6 +678,7 @@
     transition: gap .2s;
   }
   .pro-card:hover .pro-cta { gap: 8px; }
+  .freemkit-card { grid-column: 2 / span 2; }
 
   /* ══════════════════════════════════════
      ABOUT
@@ -1010,6 +1011,7 @@
     .retired-grid { grid-template-columns: 1fr; }
     .archive-grid { grid-template-columns: 1fr; }
     .premium-grid { grid-template-columns: repeat(2,1fr); }
+    .freemkit-card { grid-column: 1 / -1; }
     .about-grid { grid-template-columns: 1fr; gap: 40px; }
     .founder-card { padding: 28px; }
     .gh-box { padding: 40px 24px; }
@@ -1025,6 +1027,7 @@
     .hero-stat:nth-child(3),
     .hero-stat:nth-child(4) { border-top: 1px solid var(--wz-stone); }
     .premium-grid { grid-template-columns: 1fr; }
+    .freemkit-card { grid-column: auto; }
     .library-card { grid-template-columns: 1fr; }
     .library-card .btn-primary { grid-column: auto; }
     .footer-top { grid-template-columns: 1fr; }
@@ -1368,7 +1371,7 @@
   <div class="container">
     <div class="eyebrow reveal">Go Further</div>
     <h2 class="section-title reveal">Premium WordPress Plugins</h2>
-    <p class="section-desc reveal">Need more power? Pro versions unlock advanced features, priority support, and extended functionality for the most popular WebberZone plugins.</p>
+    <p class="section-desc reveal">Explore Pro upgrades for our flagship plugins, plus FreemKit, a standalone integration that connects Freemius products to Kit.</p>
 
     <div class="premium-grid">
 
@@ -1402,6 +1405,14 @@
         <div class="pro-name">Knowledge Base Pro</div>
         <p class="pro-desc">Unlock advanced knowledge base features including role-based access, expanded layouts, and additional customisation options.</p>
         <span class="pro-cta">View Pro →</span>
+      </a>
+
+      <a href="https://webberzone.com/plugins/freemkit/" target="_blank" rel="noopener" class="pro-card reveal d4 freemkit-card">
+        <span class="pro-badge">⚡ Pro</span>
+        <div class="pro-icon">✉️</div>
+        <div class="pro-name">FreemKit</div>
+        <p class="pro-desc">Connect Freemius products to Kit. Route free and paid customers to the right forms and tags, and sync existing subscribers.</p>
+        <span class="pro-cta">View FreemKit →</span>
       </a>
 
     </div>
@@ -1637,12 +1648,17 @@
           <div class="tl-item">
             <div class="tl-yr">Aug 2026</div>
             <div class="tl-ti">Image Optimizer <a href="https://plugins.trac.wordpress.org/changeset/3664258" target="_blank" rel="noopener" class="tl-cs">r3664258 ↗</a></div>
-            <div class="tl-de">Converts your media library to WebP and AVIF and serves the best format each browser supports — the newest addition.</div>
+            <div class="tl-de">Converts your media library to WebP and AVIF and serves the best format each browser supports.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-yr">Nov 2026</div>
+            <div class="tl-ti"><a href="https://webberzone.com/plugins/freemkit/" target="_blank" rel="noopener">FreemKit</a></div>
+            <div class="tl-de">Connects Freemius products to Kit forms and tags, with separate customer onboarding and subscriber sync.</div>
           </div>
           <div class="tl-item">
             <div class="tl-yr">Today</div>
             <div class="tl-ti">67,000+ Sites — 4.7M+ Downloads</div>
-            <div class="tl-de">Free, open-source plugins trusted worldwide — with Pro versions available for Contextual Related Posts, Top 10, Better Search, and Knowledge Base.</div>
+            <div class="tl-de">Free, open-source plugins trusted worldwide, Pro plans for four flagship plugins, and FreemKit for Freemius-to-Kit customer onboarding.</div>
           </div>
         </div>
       </div>
