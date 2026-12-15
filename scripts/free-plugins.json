@@ -1,0 +1,41 @@
+{
+  "description": "Free WordPress plugins listed in index.html #plugins (wordpress.org + GitHub stats). Retired and premium-only listings are excluded from aggregates.",
+  "plugins": [
+    {
+      "slug": "contextual-related-posts",
+      "github_repo": "contextual-related-posts"
+    },
+    {
+      "slug": "top-10",
+      "github_repo": "top-10"
+    },
+    {
+      "slug": "better-search",
+      "github_repo": "better-search"
+    },
+    {
+      "slug": "knowledgebase",
+      "github_repo": "knowledgebase"
+    },
+    {
+      "slug": "add-to-all",
+      "github_repo": "add-to-all"
+    },
+    {
+      "slug": "autoclose",
+      "github_repo": "autoclose"
+    },
+    {
+      "slug": "webberzone-link-warnings",
+      "github_repo": "webberzone-link-warnings"
+    },
+    {
+      "slug": "webberzone-code-block-highlighting",
+      "github_repo": "webberzone-code-block-highlighting"
+    },
+    {
+      "slug": "webberzone-image-optimizer",
+      "github_repo": "webberzone-image-optimizer"
+    }
+  ]
+}
