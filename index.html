@@ -457,6 +457,7 @@
     align-items: stretch;
     gap: 20px;
   }
+  .dev-grid > .library-card { grid-column: 1 / -1; }
   .library-card {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr) auto;
@@ -1444,8 +1445,8 @@
     <div class="plugins-hd">
       <div>
         <div class="eyebrow reveal">For Developers</div>
-        <h2 class="section-title reveal">Developer Libraries</h2>
-        <p class="section-desc reveal">The building blocks behind WebberZone plugins, released for anyone to use in their own. Copy them in, rename the namespace, and ship.</p>
+        <h2 class="section-title reveal">Developer Tools &amp; Libraries</h2>
+        <p class="section-desc reveal">Open-source building blocks and AI agent skills for developers. Use them in your own projects and adapt them to your workflow.</p>
       </div>
     </div>
 
@@ -1475,6 +1476,16 @@
           <svg class="agent-pill-copy" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
           <svg class="agent-pill-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
         </button>
+      </div>
+
+      <div class="repo-card reveal library-card">
+        <div class="repo-icon" aria-hidden="true">🧰</div>
+        <div>
+          <div class="eyebrow">AI Agent Skills · MIT</div>
+          <h3 class="repo-name"><a href="https://github.com/WebberZone/agent-skills" target="_blank" rel="noopener">WebberZone Agent Skills</a></h3>
+          <p class="repo-desc">Reusable instructions for Claude Code, Codex, and other compatible AI agents. Research legal questions, write and maintain technical documentation, and review WordPress query performance. Includes installation, example prompts, and customisation guidance.</p>
+        </div>
+        <a href="https://github.com/WebberZone/agent-skills" target="_blank" rel="noopener" class="btn-primary">Explore skills ↗</a>
       </div>
 
     </div>
@@ -1784,6 +1795,7 @@
         <ul>
           <li><a href="https://github.com/WebberZone" target="_blank">GitHub Org</a></li>
           <li><a href="https://webberzone.github.io/Settings_API/" target="_blank">Settings API Docs</a></li>
+          <li><a href="https://github.com/WebberZone/agent-skills" target="_blank" rel="noopener">Agent Skills</a></li>
           <li><a href="https://webberzone.github.io/code-library/" target="_blank" rel="noopener">Code Library</a></li>
           <li><a href="#retired">Retired Plugins</a></li>
           <li><a href="https://webberzone.com" target="_blank">WebberZone.com</a></li>
