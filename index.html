@@ -458,6 +458,12 @@
     gap: 20px;
   }
   .dev-grid > .library-card { grid-column: 1 / -1; }
+  .dev-library-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+  }
   .library-card {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr) auto;
@@ -1489,29 +1495,26 @@
       </div>
 
     </div>
-  </div>
-</section>
 
-<!-- ══════════ CODE LIBRARY ══════════ -->
-<section class="plugins" id="code-library">
-  <div class="container">
-    <div class="repo-card reveal library-card">
-      <div class="repo-icon" aria-hidden="true">📚</div>
-      <div>
-        <div class="eyebrow">Customization Snippets</div>
-        <h2 class="repo-name"><a href="https://webberzone.github.io/code-library/" target="_blank" rel="noopener">WebberZone Code Library</a></h2>
-        <p class="repo-desc">Search practical PHP snippets for Better Search, Contextual Related Posts, and Top 10. Each entry includes placement, requirements, review status, and installation notes.</p>
+    <div class="dev-library-stack" id="code-library">
+      <div class="repo-card reveal library-card">
+        <div class="repo-icon" aria-hidden="true">📚</div>
+        <div>
+          <div class="eyebrow">Customization Snippets</div>
+          <h2 class="repo-name"><a href="https://webberzone.github.io/code-library/" target="_blank" rel="noopener">WebberZone Code Library</a></h2>
+          <p class="repo-desc">Search practical PHP snippets for Better Search, Contextual Related Posts, and Top 10. Each entry includes placement, requirements, review status, and installation notes.</p>
+        </div>
+        <a href="https://webberzone.github.io/code-library/" target="_blank" rel="noopener" class="btn-primary">Browse snippets ↗</a>
       </div>
-      <a href="https://webberzone.github.io/code-library/" target="_blank" rel="noopener" class="btn-primary">Browse snippets ↗</a>
-    </div>
-    <div class="repo-card reveal library-card" id="freemfs" style="margin-top: 24px">
-      <div class="repo-icon" aria-hidden="true">🎫</div>
-      <div>
-        <div class="eyebrow">FreeScout module · AGPL-3.0</div>
-        <h2 class="repo-name"><a href="https://webberzone.github.io/FreemFS/">FreemFS</a></h2>
-        <p class="repo-desc">Check a customer’s Freemius licenses, renewal status and site activations in the FreeScout conversation sidebar. FreemFS looks up every email on the customer record across the products you connect.</p>
+      <div class="repo-card reveal library-card" id="freemfs">
+        <div class="repo-icon" aria-hidden="true">🎫</div>
+        <div>
+          <div class="eyebrow">FreeScout module · AGPL-3.0</div>
+          <h2 class="repo-name"><a href="https://webberzone.github.io/FreemFS/">FreemFS</a></h2>
+          <p class="repo-desc">Check a customer’s Freemius licenses, renewal status and site activations in the FreeScout conversation sidebar. FreemFS looks up every email on the customer record across the products you connect.</p>
+        </div>
+        <a href="https://webberzone.github.io/FreemFS/" class="btn-primary">Explore FreemFS →</a>
       </div>
-      <a href="https://webberzone.github.io/FreemFS/" class="btn-primary">Explore FreemFS →</a>
     </div>
   </div>
 </section>
