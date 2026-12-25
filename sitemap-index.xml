@@ -1,12 +1,21 @@
+---
+layout: null
+permalink: /sitemap-index.xml
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap><loc>https://webberzone.github.io/sitemap.xml</loc></sitemap>
-  <sitemap><loc>https://webberzone.github.io/Settings_API/sitemap.xml</loc></sitemap>
-  <sitemap><loc>https://webberzone.github.io/webberzone-acf-country/sitemap.xml</loc></sitemap>
-  <sitemap><loc>https://webberzone.github.io/webberzone-ai-account-connector/sitemap.xml</loc></sitemap>
-  <sitemap><loc>https://webberzone.github.io/webberzone-chatgpt-account/sitemap.xml</loc></sitemap>
-  <sitemap><loc>https://webberzone.github.io/webberzone-grok-account/sitemap.xml</loc></sitemap>
-  <sitemap><loc>https://webberzone.github.io/kit-subscriber-auditor/sitemap.xml</loc></sitemap>
-  <sitemap><loc>https://webberzone.github.io/FreemFS/sitemap.xml</loc></sitemap>
-  <sitemap><loc>https://webberzone.github.io/code-library/sitemap-0.xml</loc></sitemap>
+  <sitemap><loc>{{ '/sitemap.xml' | absolute_url }}</loc></sitemap>
+{% assign home = site.pages | where: 'url', '/' | first %}
+{% assign links = home.content | split: 'href="https://webberzone.github.io/' %}
+{% assign projects = 'kit-subscriber-auditor' | split: ',' %}
+{% for link in links offset:1 %}
+  {% assign path = link | split: '"' | first %}
+  {% assign slug = path | split: '/' | first %}
+  {% assign base = slug | append: '/' %}
+  {% if slug and path == base %}{% assign projects = projects | push: slug %}{% endif %}
+{% endfor %}
+{% assign projects = projects | uniq | sort %}
+{% for project in projects %}
+  <sitemap><loc>{{ site.url }}/{{ project | xml_escape }}/{% if project == 'code-library' %}sitemap-0.xml{% else %}sitemap.xml{% endif %}</loc></sitemap>
+{% endfor %}
 </sitemapindex>
