@@ -7,7 +7,7 @@ permalink: /sitemap-index.xml
   <sitemap><loc>{{ '/sitemap.xml' | absolute_url }}</loc></sitemap>
 {% assign home = site.pages | where: 'url', '/' | first %}
 {% assign links = home.content | split: 'href="https://webberzone.github.io/' %}
-{% assign projects = 'kit-subscriber-auditor' | split: ',' %}
+{% assign projects = '' | split: ',' %}
 {% for link in links offset:1 %}
   {% assign path = link | split: '"' | first %}
   {% assign slug = path | split: '/' | first %}
