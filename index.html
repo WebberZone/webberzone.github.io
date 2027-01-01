@@ -1903,13 +1903,15 @@ layout: null
     </div>
 
     <div class="footer-bot">
-      <p>&copy; 2026 <a href="https://webberzone.com" target="_blank">WebberZone</a> &middot; <a href="https://github.com/WebberZone" target="_blank">github.com/WebberZone</a></p>
+      <p>&copy; <span id="footer-year"></span> <a href="https://webberzone.com" target="_blank">WebberZone</a> &middot; <a href="https://github.com/WebberZone" target="_blank">github.com/WebberZone</a></p>
       <span class="wp-chip" aria-label="Built for WordPress">&#x2764;&#xFE0F; Built for WordPress</span>
     </div>
   </div>
 </footer>
 
 <script>
+document.getElementById('footer-year').textContent = String(new Date().getFullYear());
+
 /* ── Nav scroll shadow ── */
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 40), {passive:true});
